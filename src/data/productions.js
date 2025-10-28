@@ -1,0 +1,62 @@
+export const productions = [
+    {
+        id: 100,
+        title: "بیونر دی جی سماعه رأس",
+        firstImage:"/images/products/productions/1.jpeg",
+        secondImage:"/images/products/productions/2.jpeg",
+        images: [
+            "/images/products/productions/1.jpeg",
+            "/images/products/productions/2.jpeg",
+            "/images/products/productions/3.jpeg",
+            "/images/products/productions/4.jpeg"
+        ],
+        price: 50,
+        discount: 30,
+        rating:4.1,
+        reviews: "4,521",
+    },
+    {
+        id: 101,
+        title: "هوکو سماعه الأذن",
+        firstImage:"/images/products/productions/11.jpeg",
+        secondImage:"/images/products/productions/12.jpeg",
+        images: [
+            "/images/products/productions/11.jpeg",
+            "/images/products/productions/12.jpeg",
+        ],
+        price: 40,
+        discount: 20,
+        rating:4.1,
+        reviews: "1,870",
+    },
+    {
+        id: 102,
+        title: "سامسونج تابلیت",
+        firstImage:"/images/products/productions/21.jpeg",
+        secondImage:"/images/products/productions/22.jpeg",
+        images: [
+            "/images/products/productions/21.jpeg",
+            "/images/products/productions/22.jpeg",
+            "/images/products/productions/23.jpeg",
+        ],
+        price: 200,
+        discount: 40,
+        rating:4.5,
+        reviews: "584",
+    },
+    {
+        id: 103,
+        title: "سامسونج هاتف جالاسکی",
+        firstImage:"/images/products/productions/31.jpeg",
+        secondImage:"/images/products/productions/32.jpeg",
+        images: [
+            "/images/products/productions/31.jpeg",
+            "/images/products/productions/32.jpeg",
+            "/images/products/productions/33.jpeg",
+        ],
+        price: 550,
+        discount: 20,
+        rating:4.8,
+        reviews: "8,170",
+    },
+]
