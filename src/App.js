@@ -1,6 +1,6 @@
 import Footer from "./components/footer/Footet";
 import Header from "./components/header/Header";
-import {BrowserRouter, Routes, Route, createHashRouter} from 'react-router-dom'
+import {BrowserRouter, Routes, Route} from 'react-router-dom'
 import Home from "./pages/home/Home";
 import Cart from "./pages/cart/Cart";
 import Products from "./pages/products/Products";
@@ -11,12 +11,14 @@ import ProductClothes from "./pages/products/category/ProductClothes";
 import ProductBoots from "./pages/products/category/ProductBoots";
 import Productions from "./components/special-offers/Productions";
 import Production from "./pages/special-offer-page/Productions";
+import Admin from "./pages/admin/Admin";
 
 
 function App() {
   return (
     <BrowserRouter className="App">
       <Routes>
+        <Route path="/admin" element={<Admin />} />
         <Route path="/" element={ <> <Header/> <Home/> <Footer/> </>} />
         <Route path="/cart" element={ <> <Header/> <Cart/> <Footer/> </>} />
         <Route path="/products" element={ <> <Header/> <Products/> <Footer/> </>} />

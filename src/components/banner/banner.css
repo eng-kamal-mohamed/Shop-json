@@ -1,14 +1,25 @@
 .header-banner {
-    width: 100%;
+    width: min(1320px, 100%);
     display: flex;
-    align-items: flex-start;
+    align-items: stretch;
     justify-content: space-between;
-    padding: 10px 30px;
+    gap: 16px;
+    margin: 0 auto;
+    padding: 28px clamp(16px, 4vw, 48px);
 }
 
 .header-banner-img {
-    width: 49%;
-    height: 300px;
+    width: calc(50% - 8px);
+    height: clamp(185px, 27vw, 340px);
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px #28364d14;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.header-banner-img:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 17px 36px #28364d20;
 }
 
 @media (max-width: 920px) {
@@ -18,12 +29,13 @@
 
     .header-banner-img {
         width: 100%;
-        margin-bottom: 20px;
+        height: clamp(190px, 45vw, 300px);
     }
 }
 
 @media (max-width: 720px) {
     .header-banner {
-       padding: 15px;
+       gap: 12px;
+       padding: 18px 15px;
     }
 }

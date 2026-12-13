@@ -1,31 +1,47 @@
 :root {
-  --main-color: #efefef;
-  --primary-color: #2c3e50;
-  --secondary-color: #34495e;
-  --light-red-color: #e74c3c;
-  --strong-red-color: #c0392b;
-  --warning-color: #ffc107;
-  --success-color: #28a745;
-  --info-color: #2a7ddbb3;
-  --gray-color: rgb(88, 88, 88);
+  --main-color: #f5f6f8;
+  --primary-color: #202b45;
+  --secondary-color: #182238;
+  --light-red-color: #e77868;
+  --strong-red-color: #c44e43;
+  --warning-color: #f4c267;
+  --success-color: #168b74;
+  --info-color: #5276b2;
+  --gray-color: #666e7c;
   --white-color: #fff;
 }
 
-*{
+* {
   font-family: "Noto Kufi Arabic", sans-serif;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: var(--main-color);
   direction: rtl;
+  color: #263248;
+  -webkit-font-smoothing: antialiased;
 }
 
 input:focus,
-select:focus {
+select:focus,
+button:focus-visible,
+a:focus-visible {
   outline: none;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #7c6ce599;
+  outline-offset: 2px;
 }
 
 ul {
@@ -38,4 +54,8 @@ button:disabled {
 
 a {
   text-decoration: none;
+}
+
+button {
+  font: inherit;
 }
