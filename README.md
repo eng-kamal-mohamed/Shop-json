@@ -90,8 +90,8 @@
 
 ## 👨‍💻 المطور
 
-**كمال --- Frontend Developer**
+**kamal mohamed  --- Frontend Developer**
 
 متخصص في بناء واجهات تفاعلية عصرية باستخدام React وNext.js\
 يمكنك التواصل معي عبر:\
-🔗 [GitHub](https://github.com/KamalABO)
+🔗 [GitHub](https://github.com/eng-kamal-mohamed)
